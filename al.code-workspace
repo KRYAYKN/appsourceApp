@@ -4,6 +4,9 @@
       "path": "appsourceApp"
     },
     {
+      "path": "AppsourceApp.Test"
+    },
+    {
       "path": ".AL-Go"
     }
   ],
